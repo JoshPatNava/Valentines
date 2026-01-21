@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YESSS!!!!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>YAYYYY!</h1>
+    <p>
+        I love you very much my beloved. 
+        You make me the happeiest person on this earth.
+        I can't wait to spend many more valentines with you my beloved mwah.
+    </p>
+  </div>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    window.addEventListener("load", () => {
+      const duration = 2000;
+      const end = Date.now() + duration;
+
+      (function frame() {
+        confetti({
+          particleCount: 6,
+          spread: 70,
+          startVelocity: 35,
+          origin: { x: Math.random(), y: 0.9 }
+        });
+
+        if (Date.now() < end) requestAnimationFrame(frame);
+      })();
+    });
+  </script>
+</body>
+</html>
