@@ -14,12 +14,23 @@
             </div>
             <p id="message" class="message"></p>
         </div>
-          <script>
-    function tryAgain() {
-      document.getElementById("message").innerText =
-        "That is not right Marjorie TRY AGAIN!";
-    }
-  </script>
+        <script>
+        const messages = [
+            "Nope not the right answer!",
+            "Stop it baby!",
+            "you are very bad!",
+            "Nice try!",
+            "Not Available!"
+        ];
+
+        let clickCount = 0;
+
+        function tryAgain() {
+            const messageEl = document.getElementById("message");
+            messageEl.innerText = messages[clickCount % messages.length];
+            clickCount++;
+        }
+        </script>
       <div class="hearts">
         <span>❤️</span>
         <span>💖</span>
